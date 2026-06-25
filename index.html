@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>matris</title>
+    <link rel="stylesheet" href="style.css" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" >
+</head>
+<body>
+    <header class="header">
+        <div class="header-">
+            <div class="logo"><h2><i class="fa-solid fa-calculator" ></i> calculator</h2></div>
+            <div class="list">
+                <ul class="list-">
+                    <li class="matris- matris-1">
+                        <input style="display:none;" class="input">
+                        <label class="label-men">
+                            <a id="M-1" class="href-matris href-1" href="#matris-1">M-1</a>
+                        </label>
+                    </li>
+                    <li class="matris- matris-2">
+                        <input style="display:none;" class="input">
+                        <label class="label-men">
+                            <a id="M-2" class="href-matris href-2" href="#matris-2">M-2</a>
+                        </label>
+                    </li>
+                    <li class="matris- matris-3">
+                        <input style="display:none;" class="input">
+                        <label class="label-men">
+                            <a id="M-3" class="href-matris href-3" href="#matris-3">M-3</a>
+                        </label>
+                    </li>
+                    <li class="matris- matris-4">
+                        <input style="display:none;" class="input">
+                        <label class="label-men">
+                            <a id="M-4" class="href-matris href-4" href="#matris-4">M-4</a>
+                        </label>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+        <main class="main">
+            <!-- matris number one -->
+            <div class="fase-matris" id="matris-1"> 
+                <div class="caluiter">
+                    <div class="input-"><input id="input-matris-1" class="input" type="text" readonly placeholder="0"></div>
+                    <div class="row-matris row-1">
+                        <button id="button-c" class="button-number clear-button" style="color:rgb(0, 0, 0);background-color:red;border:red;">c</button>
+                        <button id="button-%" class="button-number ">%</button>
+                        <button id="button-clear" class="button-number "><i class="fa-solid fa-rectangle-xmark" style="color: rgb(0, 0, 0);"></i></button>
+                        <button id="button-/" class="button-number matris-button" style="color:rgb(1, 175, 1);background-color:rgba(0,0,0,0.5);border:rgba(0,0,0,0.5);">/</button>
+                    </div>
+                    <div class="row-matris row-2">
+                        <button id="button-number-1" class="button-number ">1</button>
+                        <button id="button-number-2" class="button-number ">2</button>
+                        <button id="button-number-3" class="button-number ">3</button>
+                        <button id="button-x" class="button-number matris-button" style="color:rgb(1, 175, 1);background-color:rgba(0,0,0,0.5);border:rgba(0,0,0,0.5);">x</button>
+                    </div>
+                    <div class="row-matris row-3">
+                        <button id="button-number-4" class="button-number ">4</button>
+                        <button id="button-number-5" class="button-number ">5</button>
+                        <button id="button-number-6" class="button-number ">6</button>
+                        <button id="button--" class="button-number matris-button" style="color:rgb(1, 175, 1);background-color:rgba(0,0,0,0.5);border:rgba(0,0,0,0.5);">-</button>
+                    </div>
+                    <div class="row-matris row-4">
+                        <button id="button-number-7" class="button-number ">7</button>
+                        <button id="button-number-8" class="button-number ">8</button>
+                        <button id="button-number-9" class="button-number ">9</button>
+                        <button id="button-+" class="button-number matris-button" style="color:rgb(1, 175, 1);background-color:rgba(0,0,0,0.5);border:rgba(0,0,0,0.5);">+</button>
+                    </div>
+                    <div class="row-matris row-5">
+                        <button id="button-number-0" class="button-number ">0</button>
+                        <button id="button-." class="button-number ">.</button>
+                        <button id="button-=" class="button-number equal">=</button>
+                        
+                    </div>
+                    <div class="menu-save" id="menu-save"><textarea class="save-" id="menu-input" readonly placeholder="0"></textarea></div>
+                </div>
+            </div>
+            <!-- matris number two -->
+            <div class="fase-matris" id="matris-2"> 
+                <div class="caluiter">
+                    <div class="input-"><input id="input-from-2" class="input" type="text" readonly placeholder="0.00"><i id="btn-list-from" class="fa-solid fa-caret-down" style="color: rgb(255, 255, 255);"></i>
+                        <ul id="list-data-from" class="list-menu" style="padding:0%;">
+                            <li id="list-item-1" class="list-menu-1 list-item-1">km</li>
+                            <li id="list-item-2" class="list-menu-1 list-item-2">m</li>
+                            <li id="list-item-3" class="list-menu-1 list-item-3">dm</li>
+                            <li id="list-item-4" class="list-menu-1 list-item-4">cm</li>
+                            <li id="list-item-5" class="list-menu-1 list-item-5">mm</li>
+                        </ul>
+                    </div>
+
+                    <div class="input-"><input id="input-to-2" class="input" type="text" readonly placeholder="0.00"><i id="btn-list-to" class="fa-solid fa-caret-down" style="color: rgb(255, 255, 255);"></i>
+                        <ul id="list-data-to" class="list-menu" style="padding:0%;">
+                            <li id="list-item-6" class="list-menu-1 list-item-6">km</li>
+                            <li id="list-item-7" class="list-menu-1 list-item-7">m</li>
+                            <li id="list-item-8" class="list-menu-1 list-item-8">dm</li>
+                            <li id="list-item-9" class="list-menu-1 list-item-9">cm</li>
+                            <li id="list-item-10" class="list-menu-1 list-item-10">mm</li>
+                        </ul>
+                    </div>
+                    <div class="row-matris row-1">
+                        <button id="button-from-c" class="button-number clear-button" style="color:rgb(0, 0, 0);background-color:red;border:red;width: 130px;">c</button>
+                        <button id="button-from-clear" class="button-number "><i class="fa-solid fa-rectangle-xmark" style="color: rgb(0, 0, 0);"></i></button>
+                    </div>
+                    <div class="row-matris row-2">
+                        <button id="button-number-from-1" class="button-number ">1</button>
+                        <button id="button-number-from-2" class="button-number ">2</button>
+                        <button id="button-number-from-3" class="button-number ">3</button>
+                    </div>
+                    <div class="row-matris row-3">
+                        <button id="button-number-from-4" class="button-number ">4</button>
+                        <button id="button-number-from-5" class="button-number ">5</button>
+                        <button id="button-number-from-6" class="button-number ">6</button>
+                    </div>
+                    <div class="row-matris row-4">
+                        <button id="button-number-from-7" class="button-number ">7</button>
+                        <button id="button-number-from-8" class="button-number ">8</button>
+                        <button id="button-number-from-9" class="button-number ">9</button>
+                    </div>
+                    <div class="row-matris row-5">
+                        <button id="button-number-from-0" class="button-number ">0</button>
+                        <button id="button-from-." class="button-number ">.</button>
+                        <button id="button-number-from-00" class="button-number ">00</button>
+                    </div>
+                </div>
+            </div>
+            <div class="fase-matris" id="matris-3">
+                <div class="caluiter">
+                    <h2>matris number 3</h2>
+                </div>
+            </div>
+            <div class="fase-matris" id="matris-4">
+                <div class="caluiter">
+                    <h2>matris number 4</h2>
+                </div>
+            </div>
+        </main>
+        <div style="display:flex;justify-content:center;">
+            <div class="memory" id="menu-btn">
+                <i class="fa-solid fa-bookmark"> </i><P> اخر العمليات</P>
+            </div>
+        </div>
+    <script src="script.js"></script>
+    </body>
+</html>

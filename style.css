@@ -1,0 +1,242 @@
+/* General amendments */
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px;
+    font-weight: bold;
+    transition:0.3s;
+}
+body{
+    background:rgb(213, 212, 212);
+    background-image: radial-gradient(circle, #ffffff, #000000);
+
+}
+/* Head adjustments */
+.header{
+    display:flex;
+    justify-content:center;
+}
+.header-{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    background-color:rgb(65, 63, 63);
+    width:600px;
+    margin:10px;
+    padding:10px;
+    border-radius:40px;
+    box-shadow:10px 10px 20px rgba(0,0,0,0.5);
+    color:rgb(154, 154, 154);
+}
+.href-matris{
+    text-decoration:none;
+    color:rgb(154, 154, 154);
+}
+.list-{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+.matris-{
+    border-radius:10px;
+    padding:5px;
+    width:40px;
+}
+
+/* body adjustments */
+.main{
+    display:flex;
+    width:100vw;
+    height:81vh;
+    overflow-x:hidden;
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+}
+.input-{
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    margin:10px 20px;
+    position:relative;
+}
+.input{
+    background-color: #1a1a1a;
+    color: #00ff66;           
+    font-size: 1.5rem;          
+    text-align: left;       
+    padding: 5px 5px;          
+    border: none;             
+    border-radius: 10px;      
+    box-shadow: inset 0px 8px 8px rgba(0,0,0,0.5);
+    width:300px;
+    height:30px;
+}
+.fa-caret-down{
+    cursor:pointer;
+    position:absolute;
+    top:5px;
+    right:30px;
+}
+.list-menu{
+    position:absolute;
+    top:0;
+    right:20px;
+    width:50px;
+    background:white;
+    z-index:999;
+    list-style:none;
+    text-align:center;
+    display:none;
+}
+
+.list-menu.show-list-from{
+    display:block;
+}
+.list-menu.show-list-to{
+    display:block;
+}
+.fase-matris{
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    margin-top:160px;
+    flex:0 0 100vw;
+    height:80vh;
+}
+.caluiter{
+    display:flex;
+    justify-content:center;
+    flex-direction: column;
+    background-image: radial-gradient(circle, #a09f9f, #000000);
+    padding:10px;
+    margin-top:100px;
+    border-radius:50px;
+    box-shadow:8px 8px 20px 15px rgba(0,0,0,0.5);
+    width:400px;
+    height:500px;
+    position:relative;
+}
+.menu-save{
+    display:none;
+    
+}
+.save-{
+    position:absolute;
+    left:0;
+    top:0;
+    height: 100%;
+    width:100%;
+    border-radius:10%;
+    border:0px solid rgb(255, 255, 255);
+    background:white;
+    
+}
+.menu-save.show,.save-{
+    display:block;
+    animation-name:show;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both;
+}
+@keyframes show{
+    0%{
+        display:block;
+        height:0%;
+    }
+    25%{
+        display:block;
+        height:25%;
+    }
+    50%{
+        display:block;
+        height:50;
+    }
+    75%{
+        display:block;
+        height:75%;
+    }
+    100%{
+        display:block;
+        height:100%;
+    }
+}
+
+.row-matris{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:10px;
+}
+.button-number{
+    width:50px;
+    height:40px;
+    border-radius:10px;
+    border:0px solid rgb(172, 168, 168);
+    box-shadow:inset -3px -3px 10px rgba(0,0,0,0.5);
+}
+.equal{
+    width:130px;
+}
+.row-1{
+    margin-top:50px;
+}
+.memory {
+width:300px;
+height:50px;
+background-color:rgb(0, 0, 0);
+color:#fff;
+display:none;
+justify-content:center;
+align-items:center;
+padding:0 10px;
+border-radius:10px;
+gap:5px;
+box-shadow:0 3px 16px rgba(0,0,0,0.5);
+}
+.memory.show-btn{
+    display:flex;
+}
+
+/* when hovering over an item */
+.button-number:hover{
+    transform:scale(1.07);
+    box-shadow:inset -3px -3px 10px rgba(0,0,0,0.5),2px 2px 10px rgba(0,0,0,0.5),inset 3px 3px 10px rgb(255,255,255);
+}
+.button-number:active{ 
+    transform:scale(.9);
+}
+.matris-button:hover{
+    transform:scale(1.07);
+    box-shadow:inset -3px -3px 10px rgba(0,0,0,0.5),2px 2px 10px rgba(49, 48, 48, 0.865),inset 3px 3px 10px rgb(65, 64, 64);
+}
+.clear-button:hover{
+    transform:scale(1.07);
+    box-shadow:inset -3px -3px 10px rgba(0,0,0,0.5),2px 2px 10px rgba(0, 0, 0, 0.5),inset 3px 3px 10px rgb(230, 100, 100);
+}
+.logo h2:hover {
+    color:blue;
+    cursor:default;
+    border-radius:10px;
+    text-shadow:0 8px 15px rgb(0, 0, 0);
+}
+.matris-:hover{
+    border-radius:10px;
+    box-shadow:inset -2px -2px 10px rgba(0,0,0,0.5),2px 2px 10px rgba(0,0,0,0.5),inset 2px 2px 10px rgb(255,255,255);
+    background-color:rgba(0,0,0,0.8);
+}
+.matris-:hover .href-matris{
+    color:blue;
+}
+.memory:hover{
+    transform:scale(1.05);
+    box-shadow:inset 3px 3px 10px rgba(139, 139, 139, 0.466),0 3px 16px rgba(0,0,0,0.5),inset 0 3px 16px rgba(60, 59, 59, 0.5);
+}
+.list-menu-1:hover{
+    background:rgba(0,0,0,0.5);
+    cursor:pointer;
+}
+.list-menu-1:active{
+    background:rgba(0, 0, 0, 0.7);
+}
